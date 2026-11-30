@@ -116,3 +116,10 @@ details.session-details summary{font-weight:800;color:var(--red);font-size:.88re
 .ws-item span{font-size:.75rem;color:#6b7280;font-weight:600}.ws-item strong{font-size:1.05rem}
 .ws-total{background:var(--red-soft)}.ws-total strong{color:var(--red)}
 @media(min-width:640px){.week-summary{grid-template-columns:repeat(4,1fr)}}
+
+.detail-text.instr{white-space:normal}
+.instr-section{margin:.2rem 0 .7rem;padding:.55rem .7rem;border-left:3px solid var(--red);background:var(--red-soft);border-radius:6px}
+.instr-head{font-weight:700;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:.25rem}
+.instr-line{margin:.15rem 0}
+.instr-list{margin:.2rem 0 .2rem 1.1rem;padding:0}
+.instr-list li{margin:.18rem 0}

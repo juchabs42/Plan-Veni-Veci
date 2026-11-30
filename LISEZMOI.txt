@@ -1,14 +1,5 @@
-MISE À JOUR V29 — PRÉPA ANDORRE
+MISE À JOUR V30 — PRÉPA ANDORRE
 
-L'application s'appelle maintenant « Prépa Andorre » (objectif Andorra by UTMB 100K, 12 juin 2027).
 Après déploiement : Réglages → Mettre à jour les semaines futures.
-Si l'installation sur le téléphone garde l'ancien nom, supprime l'icône et réinstalle depuis le navigateur.
-
-Semaine 16 (30/11–6/12) : reprise de la course à pied.
-- Lun : vélo 45' facile avec Romain
-- Mar : footing 30' + renfo poids du corps 20'
-- Mer : repos (pêche)
-- Jeu : footing 40' + muscu de remise en route (environ 60 %)
-- Ven : home trainer 40' facile
-- Sam : footing 50' vallonné + 4 × 15''
-- Dim : vélo 1 h 30 endurance + bilan
+- Les consignes clés s'affichent maintenant par blocs (échauffement, exercices, récup), avec des listes à puces et des étapes numérotées.
+- Semaine 16 réécrite dans ce format. Jeudi : gainage de 30'' juste après chaque série de soulevé de terre et de squat, puis 2' de vraie récup.

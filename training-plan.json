@@ -8,7 +8,7 @@
     "elevationM": 6100,
     "weightKg": 73,
     "sourceFile": "Preparation_Veni_Vici_12_semaines.xlsx",
-    "revision": "V29 — application renommée « Prépa Andorre », semaine 16 : reprise de la course à pied",
+    "revision": "V30 — consignes structurées (étapes, séries, récup) ; gainage 30'' entre les séries jeudi",
     "courseGpx": "course/veni_vici_2026.gpx",
     "gpxDistanceKm": 87.58,
     "gpxRawElevationGainM": 1467,
@@ -1788,7 +1788,7 @@
       "longRunMin": 0,
       "totalMin": 45,
       "sRPE": 135.0,
-      "instructions": "MIDI : vélo 45' en accompagnant Romain, très facile, FC < 140. Pas d'accélération."
+      "instructions": "VÉLO (MIDI) : 45' en accompagnant Romain\n• Très facile, FC < 140\n• Aucune accélération"
     },
     {
       "week": 16,
@@ -1804,7 +1804,7 @@
       "longRunMin": 0,
       "totalMin": 50,
       "sRPE": 150.0,
-      "instructions": "FOOTING : 30' très facile sur le plat et sur terrain souple, FC < 140. Marcher 1' si besoin, sans hésiter.\nRENFO POIDS DU CORPS (20'), 2 tours, repos 45'' :\n• Squat au poids du corps : 12\n• Step-up sur le banc de 43 cm : 8 par jambe, lent\n• Pont fessier sur une jambe : 10 par jambe\n• Mollets sur les 2 pieds, au sol (pas de talon sous le niveau d'une marche) : 15, montée 1'' et descente 3''\n• Gainage face 40'' + côté 30'' par côté\nAprès : routine pieds.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+      "instructions": "FOOTING : 30' très facile\n• Plat et terrain souple, FC < 140\n• Marcher 1' si besoin, sans hésiter\nRENFO POIDS DU CORPS (20') : 2 tours, 45'' de repos entre les exercices\n1. Squat au poids du corps × 12\n2. Step-up sur le banc de 43 cm × 8 par jambe, lent\n3. Pont fessier sur une jambe × 10 par jambe\n4. Mollets sur les 2 pieds au sol × 15 (monter en 1'', descendre en 3'', pas de talon sous le niveau du sol)\n5. Gainage face 30'' + côté 30'' de chaque côté\nAPRÈS : routine pieds\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
     },
     {
       "week": 16,
@@ -1836,7 +1836,7 @@
       "longRunMin": 0,
       "totalMin": 75,
       "sRPE": 225.0,
-      "instructions": "TÉLÉTRAVAIL.\nFOOTING (midi) : 40' très facile sur le plat, FC < 140.\nMUSCU (soir, 35') — reprise à environ 60 %, aucune série difficile :\nÉCHAUFFEMENT 10' : vélo 5' + mobilité hanches + pont fessier 2 × 10 + goblet squat avec un haltère 2 × 8.\n• Soulevé de terre : 3 × 5 à 60 kg → par côté : 20 + 5 (montée : barre seule × 8, puis 40 kg × 5 = 10 + 5 par côté)\n• Squat : 3 × 5 à 50 kg → par côté : 20 (montée : barre seule × 8, 30 kg × 5 = 10 par côté). Arrêt immédiat si la cuisse gauche tire, remplacer par goblet squat 3 × 8.\n• Fente arrière avec haltères légers : 2 × 8 par jambe\n• Mollets : montées sur les 2 pieds au sol, 3 × 12, descente lente, sans charge\n• Gainage pendant les récupérations.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+      "instructions": "FOOTING (MIDI) : 40' très facile\n• Plat, FC < 140\nMUSCU (SOIR) : 35', reprise à environ 60 %, aucune série difficile\nÉCHAUFFEMENT (10') :\n1. Vélo 5' facile\n2. Mobilité des hanches 2'\n3. Pont fessier 2 × 10\n4. Goblet squat avec un haltère 2 × 8\nSOULEVÉ DE TERRE : 3 × 5 à 60 kg (20 + 5 par côté)\n• Montée : barre seule × 8, puis 40 kg × 5 (10 + 5 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → gainage côté droit 30'' → 2' de récup\n• Série 3 → gainage côté gauche 30'' → 2' de récup\nSQUAT : 3 × 5 à 50 kg (20 par côté)\n• Montée : barre seule × 8, puis 30 kg × 5 (10 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → bird-dog 8 par côté → 2' de récup\n• Série 3 → dead bug 8 par côté → 2' de récup\n• Si la cuisse gauche tire : arrêt, goblet squat 3 × 8 à la place\nFENTE ARRIÈRE : 2 × 8 par jambe, haltères légers, 1' de récup\nMOLLETS : 3 × 12 sur les 2 pieds au sol, descente lente, sans charge, 1' de récup\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
     },
     {
       "week": 16,
@@ -1852,7 +1852,7 @@
       "longRunMin": 0,
       "totalMin": 40,
       "sRPE": 120.0,
-      "instructions": "HOME TRAINER : 40' facile, FC < 135, cadence 85–95 tr/min."
+      "instructions": "HOME TRAINER : 40' facile\n• FC < 135\n• Cadence 85–95 tr/min"
     },
     {
       "week": 16,
@@ -1868,7 +1868,7 @@
       "longRunMin": 0,
       "totalMin": 50,
       "sRPE": 150.0,
-      "instructions": "FOOTING : 50' facile sur terrain vallonné doux (pas de descente raide), FC < 145.\nFIN : 4 × 15'' d'accélération relâchée sur le plat (pas un sprint), récup 1' en marchant. Seulement si le talon est calme pendant le footing.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+      "instructions": "FOOTING : 50' facile\n• Terrain vallonné doux, pas de descente raide\n• FC < 145\nFIN : 4 × 15'' d'accélération relâchée sur le plat\n• Pas un sprint\n• 1' de récup en marchant\n• Seulement si le talon est calme pendant le footing\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
     },
     {
       "week": 16,
@@ -1884,7 +1884,7 @@
       "longRunMin": 0,
       "totalMin": 90,
       "sRPE": 270.0,
-      "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance, FC < 140 (dimanche dernier tu étais à 149 de moyenne : plus calme cette fois).\nBILAN DE LA SEMAINE À M'ENVOYER : talon au réveil chaque jour (0–10), sensations en footing, sommeil, poids moyen."
+      "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance\n• FC < 140 (dimanche dernier : 149 de moyenne, plus calme cette fois)\nBILAN À M'ENVOYER :\n• Talon au réveil chaque jour (0–10)\n• Sensations en footing\n• Sommeil et poids moyen"
     }
   ],
   "sessions": [
@@ -8624,7 +8624,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "MIDI : vélo 45' en accompagnant Romain, très facile, FC < 140. Pas d'accélération.",
+      "instructions": "VÉLO (MIDI) : 45' en accompagnant Romain\n• Très facile, FC < 140\n• Aucune accélération",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8647,7 +8647,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "MIDI : vélo 45' en accompagnant Romain, très facile, FC < 140. Pas d'accélération."
+        "instructions": "VÉLO (MIDI) : 45' en accompagnant Romain\n• Très facile, FC < 140\n• Aucune accélération"
       }
     },
     {
@@ -8670,7 +8670,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "FOOTING : 30' très facile sur le plat et sur terrain souple, FC < 140. Marcher 1' si besoin, sans hésiter.\nRENFO POIDS DU CORPS (20'), 2 tours, repos 45'' :\n• Squat au poids du corps : 12\n• Step-up sur le banc de 43 cm : 8 par jambe, lent\n• Pont fessier sur une jambe : 10 par jambe\n• Mollets sur les 2 pieds, au sol (pas de talon sous le niveau d'une marche) : 15, montée 1'' et descente 3''\n• Gainage face 40'' + côté 30'' par côté\nAprès : routine pieds.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place.",
+      "instructions": "FOOTING : 30' très facile\n• Plat et terrain souple, FC < 140\n• Marcher 1' si besoin, sans hésiter\nRENFO POIDS DU CORPS (20') : 2 tours, 45'' de repos entre les exercices\n1. Squat au poids du corps × 12\n2. Step-up sur le banc de 43 cm × 8 par jambe, lent\n3. Pont fessier sur une jambe × 10 par jambe\n4. Mollets sur les 2 pieds au sol × 15 (monter en 1'', descendre en 3'', pas de talon sous le niveau du sol)\n5. Gainage face 30'' + côté 30'' de chaque côté\nAPRÈS : routine pieds\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8693,7 +8693,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "FOOTING : 30' très facile sur le plat et sur terrain souple, FC < 140. Marcher 1' si besoin, sans hésiter.\nRENFO POIDS DU CORPS (20'), 2 tours, repos 45'' :\n• Squat au poids du corps : 12\n• Step-up sur le banc de 43 cm : 8 par jambe, lent\n• Pont fessier sur une jambe : 10 par jambe\n• Mollets sur les 2 pieds, au sol (pas de talon sous le niveau d'une marche) : 15, montée 1'' et descente 3''\n• Gainage face 40'' + côté 30'' par côté\nAprès : routine pieds.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+        "instructions": "FOOTING : 30' très facile\n• Plat et terrain souple, FC < 140\n• Marcher 1' si besoin, sans hésiter\nRENFO POIDS DU CORPS (20') : 2 tours, 45'' de repos entre les exercices\n1. Squat au poids du corps × 12\n2. Step-up sur le banc de 43 cm × 8 par jambe, lent\n3. Pont fessier sur une jambe × 10 par jambe\n4. Mollets sur les 2 pieds au sol × 15 (monter en 1'', descendre en 3'', pas de talon sous le niveau du sol)\n5. Gainage face 30'' + côté 30'' de chaque côté\nAPRÈS : routine pieds\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
       }
     },
     {
@@ -8762,7 +8762,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "TÉLÉTRAVAIL.\nFOOTING (midi) : 40' très facile sur le plat, FC < 140.\nMUSCU (soir, 35') — reprise à environ 60 %, aucune série difficile :\nÉCHAUFFEMENT 10' : vélo 5' + mobilité hanches + pont fessier 2 × 10 + goblet squat avec un haltère 2 × 8.\n• Soulevé de terre : 3 × 5 à 60 kg → par côté : 20 + 5 (montée : barre seule × 8, puis 40 kg × 5 = 10 + 5 par côté)\n• Squat : 3 × 5 à 50 kg → par côté : 20 (montée : barre seule × 8, 30 kg × 5 = 10 par côté). Arrêt immédiat si la cuisse gauche tire, remplacer par goblet squat 3 × 8.\n• Fente arrière avec haltères légers : 2 × 8 par jambe\n• Mollets : montées sur les 2 pieds au sol, 3 × 12, descente lente, sans charge\n• Gainage pendant les récupérations.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place.",
+      "instructions": "FOOTING (MIDI) : 40' très facile\n• Plat, FC < 140\nMUSCU (SOIR) : 35', reprise à environ 60 %, aucune série difficile\nÉCHAUFFEMENT (10') :\n1. Vélo 5' facile\n2. Mobilité des hanches 2'\n3. Pont fessier 2 × 10\n4. Goblet squat avec un haltère 2 × 8\nSOULEVÉ DE TERRE : 3 × 5 à 60 kg (20 + 5 par côté)\n• Montée : barre seule × 8, puis 40 kg × 5 (10 + 5 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → gainage côté droit 30'' → 2' de récup\n• Série 3 → gainage côté gauche 30'' → 2' de récup\nSQUAT : 3 × 5 à 50 kg (20 par côté)\n• Montée : barre seule × 8, puis 30 kg × 5 (10 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → bird-dog 8 par côté → 2' de récup\n• Série 3 → dead bug 8 par côté → 2' de récup\n• Si la cuisse gauche tire : arrêt, goblet squat 3 × 8 à la place\nFENTE ARRIÈRE : 2 × 8 par jambe, haltères légers, 1' de récup\nMOLLETS : 3 × 12 sur les 2 pieds au sol, descente lente, sans charge, 1' de récup\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8785,7 +8785,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "TÉLÉTRAVAIL.\nFOOTING (midi) : 40' très facile sur le plat, FC < 140.\nMUSCU (soir, 35') — reprise à environ 60 %, aucune série difficile :\nÉCHAUFFEMENT 10' : vélo 5' + mobilité hanches + pont fessier 2 × 10 + goblet squat avec un haltère 2 × 8.\n• Soulevé de terre : 3 × 5 à 60 kg → par côté : 20 + 5 (montée : barre seule × 8, puis 40 kg × 5 = 10 + 5 par côté)\n• Squat : 3 × 5 à 50 kg → par côté : 20 (montée : barre seule × 8, 30 kg × 5 = 10 par côté). Arrêt immédiat si la cuisse gauche tire, remplacer par goblet squat 3 × 8.\n• Fente arrière avec haltères légers : 2 × 8 par jambe\n• Mollets : montées sur les 2 pieds au sol, 3 × 12, descente lente, sans charge\n• Gainage pendant les récupérations.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+        "instructions": "FOOTING (MIDI) : 40' très facile\n• Plat, FC < 140\nMUSCU (SOIR) : 35', reprise à environ 60 %, aucune série difficile\nÉCHAUFFEMENT (10') :\n1. Vélo 5' facile\n2. Mobilité des hanches 2'\n3. Pont fessier 2 × 10\n4. Goblet squat avec un haltère 2 × 8\nSOULEVÉ DE TERRE : 3 × 5 à 60 kg (20 + 5 par côté)\n• Montée : barre seule × 8, puis 40 kg × 5 (10 + 5 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → gainage côté droit 30'' → 2' de récup\n• Série 3 → gainage côté gauche 30'' → 2' de récup\nSQUAT : 3 × 5 à 50 kg (20 par côté)\n• Montée : barre seule × 8, puis 30 kg × 5 (10 par côté)\n• Série 1 → gainage face 30'' → 2' de récup\n• Série 2 → bird-dog 8 par côté → 2' de récup\n• Série 3 → dead bug 8 par côté → 2' de récup\n• Si la cuisse gauche tire : arrêt, goblet squat 3 × 8 à la place\nFENTE ARRIÈRE : 2 × 8 par jambe, haltères légers, 1' de récup\nMOLLETS : 3 × 12 sur les 2 pieds au sol, descente lente, sans charge, 1' de récup\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
       }
     },
     {
@@ -8808,7 +8808,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "HOME TRAINER : 40' facile, FC < 135, cadence 85–95 tr/min.",
+      "instructions": "HOME TRAINER : 40' facile\n• FC < 135\n• Cadence 85–95 tr/min",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8831,7 +8831,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "HOME TRAINER : 40' facile, FC < 135, cadence 85–95 tr/min."
+        "instructions": "HOME TRAINER : 40' facile\n• FC < 135\n• Cadence 85–95 tr/min"
       }
     },
     {
@@ -8854,7 +8854,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "FOOTING : 50' facile sur terrain vallonné doux (pas de descente raide), FC < 145.\nFIN : 4 × 15'' d'accélération relâchée sur le plat (pas un sprint), récup 1' en marchant. Seulement si le talon est calme pendant le footing.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place.",
+      "instructions": "FOOTING : 50' facile\n• Terrain vallonné doux, pas de descente raide\n• FC < 145\nFIN : 4 × 15'' d'accélération relâchée sur le plat\n• Pas un sprint\n• 1' de récup en marchant\n• Seulement si le talon est calme pendant le footing\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8877,7 +8877,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "FOOTING : 50' facile sur terrain vallonné doux (pas de descente raide), FC < 145.\nFIN : 4 × 15'' d'accélération relâchée sur le plat (pas un sprint), récup 1' en marchant. Seulement si le talon est calme pendant le footing.\nRÈGLE TALON : talon gauche ≤ 2/10 à la marche au réveil → séance complète. 3/10 → footing réduit de moitié. ≥ 4/10 ou boiterie → vélo à la place."
+        "instructions": "FOOTING : 50' facile\n• Terrain vallonné doux, pas de descente raide\n• FC < 145\nFIN : 4 × 15'' d'accélération relâchée sur le plat\n• Pas un sprint\n• 1' de récup en marchant\n• Seulement si le talon est calme pendant le footing\nTALON AU RÉVEIL :\n• ≤ 2/10 à la marche → séance complète\n• 3/10 → footing réduit de moitié\n• ≥ 4/10 ou boiterie → vélo à la place"
       }
     },
     {
@@ -8900,7 +8900,7 @@
       "heat_min": 0,
       "intensity_min": 0,
       "long_run_min": 0,
-      "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance, FC < 140 (dimanche dernier tu étais à 149 de moyenne : plus calme cette fois).\nBILAN DE LA SEMAINE À M'ENVOYER : talon au réveil chaque jour (0–10), sensations en footing, sommeil, poids moyen.",
+      "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance\n• FC < 140 (dimanche dernier : 149 de moyenne, plus calme cette fois)\nBILAN À M'ENVOYER :\n• Talon au réveil chaque jour (0–10)\n• Sensations en footing\n• Sommeil et poids moyen",
       "notes": "",
       "status": "planned",
       "original_data": {
@@ -8923,7 +8923,7 @@
         "heat_min": 0,
         "intensity_min": 0,
         "long_run_min": 0,
-        "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance, FC < 140 (dimanche dernier tu étais à 149 de moyenne : plus calme cette fois).\nBILAN DE LA SEMAINE À M'ENVOYER : talon au réveil chaque jour (0–10), sensations en footing, sommeil, poids moyen."
+        "instructions": "VÉLO EXTÉRIEUR : 1 h 30 en endurance\n• FC < 140 (dimanche dernier : 149 de moyenne, plus calme cette fois)\nBILAN À M'ENVOYER :\n• Talon au réveil chaque jour (0–10)\n• Sensations en footing\n• Sommeil et poids moyen"
       }
     }
   ],

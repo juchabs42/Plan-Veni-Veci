@@ -1,6 +1,6 @@
 const { createClient } = window.SupabaseLite;
 
-const PLAN_URL = './training-plan.json?v=29';
+const PLAN_URL = './training-plan.json?v=30';
 const LOCAL_KEY = 'veni-vici-local-sessions-v1';
 const CACHE_KEY = 'veni-vici-cache-sessions-v1';
 const INSTALL_DISMISS_KEY = 'veni-vici-install-dismissed-v1';
@@ -25,6 +25,32 @@ const state = {
 
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+function formatInstructions(text){
+  const lines=String(text||'').split('\n').map(l=>l.trim()).filter(Boolean);
+  let html='', list=null, inSection=false;
+  const closeList=()=>{ if(list){ html+=`</${list}>`; list=null; } };
+  const closeSection=()=>{ closeList(); if(inSection){ html+='</div>'; inSection=false; } };
+  for(const line of lines){
+    const head=line.match(/^([A-ZÀÂÄÇÉÈÊËÎÏÔÖÙÛÜ0-9][A-ZÀÂÄÇÉÈÊËÎÏÔÖÙÛÜ0-9 '’()×\-–\/,.]{2,}?)\s*:\s*(.*)$/);
+    const bullet=line.match(/^[•\-]\s*(.*)$/);
+    const step=line.match(/^(\d+)[.)]\s+(.*)$/);
+    if(head && head[1].replace(/[^A-ZÀ-Ü]/g,'').length>=3){
+      closeSection();
+      html+=`<div class="instr-section"><div class="instr-head">${esc(head[1])}</div>`; inSection=true;
+      if(head[2]) html+=`<div class="instr-line">${esc(head[2])}</div>`;
+    } else if(bullet){
+      if(list!=='ul'){ closeList(); html+='<ul class="instr-list">'; list='ul'; }
+      html+=`<li>${esc(bullet[1])}</li>`;
+    } else if(step){
+      if(list!=='ol'){ closeList(); html+='<ol class="instr-list">'; list='ol'; }
+      html+=`<li>${esc(step[2])}</li>`;
+    } else {
+      closeList(); html+=`<div class="instr-line">${esc(line)}</div>`;
+    }
+  }
+  closeSection();
+  return html;
+}
 
 function localISO(date) {
   const y = date.getFullYear();
@@ -421,7 +447,7 @@ function sessionCard(s){
       <div class="session-top"><div><div class="session-slot">${slotLabel(s.slot)}</div><div class="session-time">${esc(s.time_label||'Horaire libre')}</div></div><span class="pill ${s.status==='done'?'green':''}">${STATUS_LABELS[s.status]||'Prévue'}</span></div>
       <div class="session-title">${esc(s.title)}</div>
       <div class="badges">${badges.join('')}</div>
-      ${s.instructions?`<div class="detail-block"><div class="detail-label">Consignes clés</div><div class="detail-text">${esc(s.instructions)}</div></div>`:''}
+      ${s.instructions?`<div class="detail-block"><div class="detail-label">Consignes clés</div><div class="detail-text instr">${formatInstructions(s.instructions)}</div></div>`:''}
       ${s.notes?`<div class="detail-block"><div class="detail-label">Mes notes</div><div class="detail-text">${esc(s.notes)}</div></div>`:''}
     </div>
     ${state.accessMode==='viewer'?`<div class="readonly-strip">Lecture seule</div>`:''}
