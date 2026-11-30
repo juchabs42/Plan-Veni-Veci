@@ -1,7 +1,7 @@
 {
-  "name": "Prépa Veni Vici",
-  "short_name": "Veni Vici",
-  "description": "Planning quotidien de préparation Veni Vici 87 km",
+  "name": "Prépa Andorre",
+  "short_name": "Andorre",
+  "description": "Planning quotidien de préparation Andorra by UTMB 100K",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

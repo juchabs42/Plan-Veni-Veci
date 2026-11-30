@@ -1,4 +1,4 @@
-const CACHE = 'veni-vici-v28';
+const CACHE = 'andorre-v29';
 const ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const ASSETS = [
   './supabase-client.js?v=6',
   './app.js?v=24',
   './manifest.json',
-  './training-plan.json?v=28',
+  './training-plan.json?v=29',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
