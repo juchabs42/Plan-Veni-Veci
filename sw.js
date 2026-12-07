@@ -1,4 +1,4 @@
-const CACHE = 'andorre-v31';
+const CACHE = 'andorre-v32';
 const ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const ASSETS = [
   './supabase-client.js?v=6',
   './app.js?v=25',
   './manifest.json',
-  './training-plan.json?v=31',
+  './training-plan.json?v=32',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
