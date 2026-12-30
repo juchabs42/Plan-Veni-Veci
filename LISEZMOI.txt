@@ -1,0 +1,4 @@
+PRÉPA ANDORRE
+
+L'appli se met à jour toute seule à l'ouverture. Rien à faire.
+Le plan est chiffré dans plan.enc.json : il faut le compte commun et le code pour le lire.

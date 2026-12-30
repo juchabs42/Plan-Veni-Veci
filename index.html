@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#8B1E2D" />
+  <meta name="description" content="Préparation Andorra by UTMB 100K — planning quotidien et consignes." />
+  <title>Prépa Andorre</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css?v=40" />
+  <script src="config.js?v=6"></script>
+  <script src="supabase-client.js?v=40"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="Logo Prépa Andorre" class="brand-icon" />
+      <div>
+        <div class="brand-title">Prépa Andorre</div>
+        <div id="brandSubtitle" class="brand-subtitle">Andorra by UTMB 100K</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="connectionBadge" class="connection-badge">Connexion…</span>
+      <button id="installBtn" class="icon-btn hidden" aria-label="Installer l'application" title="Installer">＋</button>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell">
+    <section id="todayView" class="view active" aria-label="Aujourd'hui">
+      <div id="installCard" class="install-card hidden" aria-live="polite">
+        <div class="install-card-copy">
+          <span class="eyebrow on-red">Application mobile</span>
+          <h3>Installer l'application</h3>
+          <p id="installCardText">Ajoute cette application sur ton téléphone pour ouvrir directement la séance du jour.</p>
+        </div>
+        <div class="install-card-actions">
+          <button id="installCardBtn" class="install-primary-btn" type="button">Installer</button>
+          <button id="dismissInstallCardBtn" class="install-secondary-btn" type="button" aria-label="Fermer">Plus tard</button>
+        </div>
+      </div>
+
+      <div class="day-toolbar">
+        <button id="prevDayBtn" class="icon-btn" aria-label="Jour précédent">‹</button>
+        <button id="todayBtn" class="date-button">
+          <span id="dayTitle">Aujourd'hui</span>
+          <strong id="dayDate">—</strong>
+        </button>
+        <button id="nextDayBtn" class="icon-btn" aria-label="Jour suivant">›</button>
+      </div>
+      <div id="dayMeta" class="day-meta"></div>
+      <div id="todaySessions" class="session-list"></div>
+      <div id="eveningRoutine"></div>
+    </section>
+
+    <section id="weekView" class="view" aria-label="Semaine">
+      <div class="section-heading">
+        <button id="prevWeekBtn" class="icon-btn" aria-label="Semaine précédente">‹</button>
+        <div>
+          <span class="eyebrow">Planning</span>
+          <h2 id="weekTitle">Semaine</h2>
+        </div>
+        <button id="nextWeekBtn" class="icon-btn" aria-label="Semaine suivante">›</button>
+      </div>
+      <div id="weekPhase" class="week-phase"></div>
+      <div id="weekDays" class="week-days"></div>
+    </section>
+
+    <section id="resourcesView" class="view" aria-label="Ressources">
+      <div class="section-heading simple">
+        <div>
+          <span class="eyebrow">Référence</span>
+          <h2>Protocoles</h2>
+        </div>
+      </div>
+      <div id="resourcesContent" class="resource-list"></div>
+    </section>
+
+    <section id="settingsView" class="view" aria-label="Réglages">
+      <div class="section-heading simple">
+        <div>
+          <span class="eyebrow">Application</span>
+          <h2>Réglages</h2>
+        </div>
+      </div>
+      <div id="settingsContent"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button data-view="todayView" class="nav-item active"><span>●</span><small>Aujourd'hui</small></button>
+    <button data-view="weekView" class="nav-item"><span>▦</span><small>Semaine</small></button>
+    <button data-view="resourcesView" class="nav-item"><span>≡</span><small>Protocoles</small></button>
+    <button data-view="settingsView" class="nav-item"><span>⚙</span><small>Réglages</small></button>
+  </nav>
+
+  <div id="authModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal auth-modal">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Prépa Andorre</span>
+          <h2 id="authTitle">Connexion</h2>
+        </div>
+      </div>
+      <p class="muted">Connecte-toi avec le compte commun.</p>
+      <form id="loginForm" class="form-stack">
+        <label>Email<input id="emailInput" type="email" autocomplete="email" required /></label>
+        <label>Mot de passe<input id="passwordInput" type="password" autocomplete="current-password" required /></label>
+        <button type="submit" class="primary-btn">Se connecter</button>
+      </form>
+      <p id="authMessage" class="form-message"></p>
+    </div>
+  </div>
+
+  <div id="editModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+    <div class="modal edit-modal">
+      <div class="modal-header sticky">
+        <div>
+          <span class="eyebrow">Séance</span>
+          <h2 id="editTitle">Modifier</h2>
+        </div>
+        <button id="closeEditBtn" class="icon-btn" aria-label="Fermer">×</button>
+      </div>
+      <form id="editForm" class="form-stack">
+        <input id="editId" type="hidden" />
+        <div class="form-grid two">
+          <label>Date<input id="editDate" type="date" required /></label>
+          <label>Créneau<select id="editSlot"><option value="am">Matin</option><option value="pm">Soir</option></select></label>
+        </div>
+        <label>Horaire<input id="editTime" type="text" placeholder="18:15" /></label>
+        <label>Séance<textarea id="editSessionTitle" rows="3" required></textarea></label>
+        <div class="form-grid three">
+          <label>Durée (min)<input id="editDuration" type="number" min="0" step="1" /></label>
+          <label>RPE<input id="editRpe" type="number" min="0" max="10" step="0.5" /></label>
+          <label>D+ (m)<input id="editElevation" type="number" min="0" step="10" /></label>
+        </div>
+        <label>Consignes clés<textarea id="editInstructions" rows="4"></textarea></label>
+        <label>Notes personnelles<textarea id="editNotes" rows="4" placeholder="Ex. jambes lourdes, séance raccourcie…"></textarea></label>
+        <label>Statut<select id="editStatus"><option value="planned">Prévue</option><option value="done">Faite</option><option value="skipped">Sautée</option></select></label>
+        <div class="modal-actions">
+          <button type="submit" class="primary-btn">Enregistrer</button>
+          <button id="resetSessionBtn" type="button" class="secondary-btn">Revenir au plan initial</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="codeModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="codeTitle">
+    <div class="modal auth-modal">
+      <div class="modal-header"><div><span class="eyebrow">Une seule fois</span><h2 id="codeTitle">Code du plan</h2></div></div>
+      <p class="muted">Le plan est chiffré. Tape le code une fois : il sera gardé avec le compte.</p>
+      <form id="codeForm" class="form-stack">
+        <label>Code<input id="codeInput" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" required /></label>
+        <button type="submit" class="primary-btn">Ouvrir le plan</button>
+      </form>
+      <p id="codeMessage" class="form-message" role="status"></p>
+    </div>
+  </div>
+
+  <div id="timerModal" class="timer hidden" role="dialog" aria-modal="true" aria-labelledby="timerName">
+    <div class="timer-top"><span id="timerCount"></span><button id="timerClose" type="button" class="timer-close" aria-label="Fermer">×</button></div>
+    <div id="timerBody" class="timer-body">
+      <div id="timerPhase" class="timer-phase"></div>
+      <h2 id="timerName"></h2>
+      <p id="timerHelp"></p>
+      <div id="timerClock" class="timer-clock"></div>
+      <div class="timer-track"><div id="timerBar"></div></div>
+      <div class="timer-actions"><button id="timerPrev" type="button">Précédent</button><button id="timerPause" type="button" class="main">Pause</button><button id="timerNext" type="button">Suivant</button></div>
+    </div>
+    <div id="timerDone" class="timer-body hidden"><h2>Routine faite</h2><p>C’est noté pour aujourd’hui.</p><div class="timer-actions"><button id="timerEnd" type="button" class="main">Fermer</button></div></div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="app.js?v=40"></script>
+</body>
+</html>
